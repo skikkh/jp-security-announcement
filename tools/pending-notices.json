@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-29",
+ "checked_on": "2026-11-30",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -745,6 +745,12 @@
    "name": "EARTHBRAIN（スマートコンストラクション）",
    "url": "https://support.smartconstruction.com/hc/ja/articles/64703056694425",
    "checked_on": "2026-11-29",
+   "reason": "403"
+  },
+  {
+   "name": "日本電気（NEC・Notion AI）",
+   "url": "https://jpn.nec.com/news/info/20261127.html",
+   "checked_on": "2026-11-30",
    "reason": "403"
   }
  ]
