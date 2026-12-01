@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-30",
+ "checked_on": "2026-12-01",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -752,6 +752,24 @@
    "url": "https://jpn.nec.com/news/info/20261127.html",
    "checked_on": "2026-11-30",
    "reason": "403"
+  },
+  {
+   "name": "NHK文化センター",
+   "url": "https://www.nhk-cul.co.jp/",
+   "checked_on": "2026-12-01",
+   "reason": "503"
+  },
+  {
+   "name": "ENEOSホールディングス（ファイルサーバ）",
+   "url": "https://www.hd.eneos.co.jp/news/information/year/2026/20261130_01_01_mr02/",
+   "checked_on": "2026-12-01",
+   "reason": "JSのみ"
+  },
+  {
+   "name": "ジャガー・ランドローバー・ジャパン（プレステージ・コアソリューション）",
+   "url": "https://www.jaguar.com/ja-jp/jdx/corporate-announcement-2026.html",
+   "checked_on": "2026-12-01",
+   "reason": "JSのみ"
   }
  ]
 }
