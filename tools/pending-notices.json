@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-02",
+ "checked_on": "2026-12-03",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -776,6 +776,12 @@
    "url": "https://medicalnote.co.jp/posts/klyniEA8",
    "checked_on": "2026-12-02",
    "reason": "JSのみ"
+  },
+  {
+   "name": "ロイヤルカナン ジャポン（顧客情報に関するお詫び）",
+   "url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
+   "checked_on": "2026-12-03",
+   "reason": "403"
   }
  ]
 }
