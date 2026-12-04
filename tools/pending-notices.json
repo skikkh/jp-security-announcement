@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-03",
+ "checked_on": "2026-12-04",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -781,6 +781,18 @@
    "name": "ロイヤルカナン ジャポン（顧客情報に関するお詫び）",
    "url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
    "checked_on": "2026-12-03",
+   "reason": "403"
+  },
+  {
+   "name": "日本台湾交流協会（個人情報の漏えい）",
+   "url": "https://www.koryu.or.jp/news/kojinjyoho-202612.html",
+   "checked_on": "2026-12-04",
+   "reason": "503"
+  },
+  {
+   "name": "日本トイザらス（2026年12月2日のお知らせ）",
+   "url": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf",
+   "checked_on": "2026-12-04",
    "reason": "403"
   }
  ]
