@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-08",
+ "checked_on": "2026-12-09",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -824,6 +824,30 @@
    "url": "https://www.yamada-holdings.jp/ir/press/2026/261207_1.pdf",
    "checked_on": "2026-12-08",
    "reason": "接続エラー（応答なし）"
+  },
+  {
+   "name": "富澤商店（卸オンラインショップのお知らせ）",
+   "url": "https://b2b.tomiz.com/news/613",
+   "checked_on": "2026-12-09",
+   "reason": "本文がJavaScriptで表示され取得できない"
+  },
+  {
+   "name": "エレコム（2026年12月7日の重要なお知らせ その2）",
+   "url": "https://www.elecom.co.jp/news/important/20261207-02/",
+   "checked_on": "2026-12-09",
+   "reason": "403"
+  },
+  {
+   "name": "損害保険ジャパン（2026年12月7日リリース）",
+   "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP",
+   "checked_on": "2026-12-09",
+   "reason": "403"
+  },
+  {
+   "name": "モンベル（トップページ）",
+   "url": "https://www.montbell.jp/",
+   "checked_on": "2026-12-09",
+   "reason": "503"
   }
  ]
 }
