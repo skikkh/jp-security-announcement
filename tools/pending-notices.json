@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-10",
+ "checked_on": "2026-12-11",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -859,6 +859,18 @@
    "name": "東京電力エナジーパートナー（2026年12月9日リリース）",
    "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
    "checked_on": "2026-12-10",
+   "reason": "403"
+  },
+  {
+   "name": "ギフトパッド（2026年のお知らせ256）",
+   "url": "https://corp.giftpad.co.jp/article_source/data/news/detail/2026/256.html",
+   "checked_on": "2026-12-11",
+   "reason": "404"
+  },
+  {
+   "name": "Cygames（ニュース id-25214）",
+   "url": "https://www.cygames.co.jp/news/id-25214/",
+   "checked_on": "2026-12-11",
    "reason": "403"
   }
  ]
