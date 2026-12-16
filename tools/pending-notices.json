@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-13",
+ "checked_on": "2026-12-16",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -884,12 +884,6 @@
    "url": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf",
    "checked_on": "2026-12-12",
    "reason": "接続エラー（応答なし）"
-  },
-  {
-   "name": "愛知県 個人情報（2026年12月10日）",
-   "url": "https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html",
-   "checked_on": "2026-12-13",
-   "reason": "リダイレクトが繰り返され本文を取得できない"
   },
   {
    "name": "エーシーワークス 影響範囲",
