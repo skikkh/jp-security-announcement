@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-16",
+  "date_label": "2026年12月16日",
+  "org": "日本ラッド（アタボー5）",
+  "service": "法人向けクラウド集計サービス「アタボー5 on Azure」",
+  "kana": "にほんらっど あたぼー5 あたぼーふぁいぶ",
+  "category": "telecom_it",
+  "count": "調査中",
+  "status": "調査中",
+  "items": [],
+  "note": "法人向けクラウド集計サービス「アタボー5 on Azure」の一部の稼働環境で、IISの脆弱性を突いた不正アクセスとランサムウェアの侵入を2社の利用企業で確認したと公表しています。攻撃は2026年12月11日21時6分で、14日にサーバーの停止から判明しました。2社のサービス上の全データが利用できない状態です。情報漏えいの有無は調査中で、第三者機関によるフォレンジック調査を依頼しています。",
+  "url": "https://www.release.tdnet.info/inbs/140120261216597855.pdf",
+  "src": "公式",
+  "source_checked_on": "2026-12-16",
+  "contact": {
+   "name": "日本ラッド サイバーセキュリティ対策チーム",
+   "emails": [
+    "security-team@nippon-rad.co.jp"
+   ]
+  },
+  "contact_checked_on": "2026-12-16",
+  "contact_source": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+ },
+ {
   "date": "2026-12-15",
   "date_label": "2026年12月15日",
   "org": "ゴルフ・ドゥ（ゴルフドゥ！オンラインショップ）",
