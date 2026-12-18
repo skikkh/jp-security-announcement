@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-16",
+ "checked_on": "2026-12-18",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -890,6 +890,60 @@
    "url": "https://status.acworks.co.jp/impact",
    "checked_on": "2026-12-13",
    "reason": "503で本文を取得できない"
+  },
+  {
+   "name": "フェスタリア（オンラインショップ）",
+   "url": "https://onlineshop.festaria.jp/news/202612151530",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "ConoHa WING",
+   "url": "https://www.conoha.jp/wing/news/?ap=2015054834",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "電算ソフト（不正アクセスによる個人情報等の漏えい）",
+   "url": "https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "フェリカポケットマーケティング",
+   "url": "https://www.felicapocketmk.co.jp/news/suspend/",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "休暇村",
+   "url": "https://www.qkamura.or.jp/information/detail.asp?nid=342",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "ヨドバシ",
+   "url": "https://global.yodobashi/announcement/2382/",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で接続エラー（000）。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "mwt.co.jp 2026年12月15日発表",
+   "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で接続エラー（000、プロキシのトンネル切断）。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "東京ディズニーリゾート",
+   "url": "https://www.tokyodisneyresort.jp/attention/20261212/",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で接続エラー（000）。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "じゃらんnet",
+   "url": "https://www.jalan.net/jalan/doc/howto/kokuchi.html?id=e01bd4f8-f952-4b5a-8f66-203f4d9b0177",
+   "checked_on": "2026-12-18",
+   "reason": "2026年12月18日の取得で本文がJavaScriptで読み込まれ、取得したHTMLに本文がない。公式本文を確認できないため保留。"
   }
  ]
 }
