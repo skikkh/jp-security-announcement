@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-18",
+ "checked_on": "2026-12-19",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -938,6 +938,12 @@
    "url": "https://www.jalan.net/jalan/doc/howto/kokuchi.html?id=e01bd4f8-f952-4b5a-8f66-203f4d9b0177",
    "checked_on": "2026-12-18",
    "reason": "2026年12月18日の取得で本文がJavaScriptで読み込まれ、取得したHTMLに本文がない。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "TASAKI（セキュリティインシデント）",
+   "url": "https://www.tasaki.co.jp/security-incident-202612",
+   "checked_on": "2026-12-19",
+   "reason": "2026年12月19日の取得で503。公式本文を確認できないため保留。"
   }
  ]
 }
