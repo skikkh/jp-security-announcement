@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-21",
+ "checked_on": "2026-12-22",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -920,12 +920,6 @@
    "url": "https://global.yodobashi/announcement/2382/",
    "checked_on": "2026-12-18",
    "reason": "2026年12月18日の取得で接続エラー（000）。公式本文を確認できないため保留。"
-  },
-  {
-   "name": "mwt.co.jp 2026年12月15日発表",
-   "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
-   "checked_on": "2026-12-18",
-   "reason": "2026年12月18日の取得で接続エラー（000、プロキシのトンネル切断）。公式本文を確認できないため保留。"
   },
   {
    "name": "東京ディズニーリゾート",
