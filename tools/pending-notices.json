@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-20",
+ "checked_on": "2026-12-21",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -956,6 +956,12 @@
    "url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf",
    "checked_on": "2026-12-20",
    "reason": "2026年12月20日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "ベネフィット・ワン（2026年12月18日発表）",
+   "url": "https://corp.benefit-one.co.jp/files/pdf/news/2026/20261218.pdf",
+   "checked_on": "2026-12-21",
+   "reason": "2026年12月21日の取得で403。公式本文を確認できないため保留。"
   }
  ]
 }
