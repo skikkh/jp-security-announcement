@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-25",
+ "checked_on": "2026-12-26",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -1010,6 +1010,24 @@
    "url": "https://www.ana.co.jp/ja/jp/special-notice/001658.html",
    "checked_on": "2026-12-25",
    "reason": "2026年12月25日の取得で混雑・メンテナンス表示のみ。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "エディオン（リフォームの見積・案件管理システム・2026年12月25日発表）",
+   "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261225_pr_1_0.pdf",
+   "checked_on": "2026-12-26",
+   "reason": "2026年12月26日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "JKA（KEIRIN.JP・2026年12月25日続報）",
+   "url": "https://www.keirin-autorace.or.jp/NEWS/important/20261225_03.html",
+   "checked_on": "2026-12-26",
+   "reason": "2026年12月26日の取得で403。公式本文を確認できないため保留。"
+  },
+  {
+   "name": "高齢者住宅協会（サービス付き高齢者向け住宅情報提供システム・2026年12月25日発表）",
+   "url": "https://www.satsuki-jutaku.mlit.go.jp/",
+   "checked_on": "2026-12-26",
+   "reason": "2026年12月26日の取得でHTTP 404（お知らせ本文は表示されるが、手順書に従い保留）。"
   }
  ]
 }
