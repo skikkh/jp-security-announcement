@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-26",
+ "checked_on": "2026-12-27",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -1028,6 +1028,18 @@
    "url": "https://www.satsuki-jutaku.mlit.go.jp/",
    "checked_on": "2026-12-26",
    "reason": "2026年12月26日の取得でHTTP 404（お知らせ本文は表示されるが、手順書に従い保留）。"
+  },
+  {
+   "name": "テレビ朝日（社内業務システム）",
+   "url": "https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf",
+   "checked_on": "2026-12-27",
+   "reason": "HTTP 406で取得できず"
+  },
+  {
+   "name": "愛知県（ferret One／ベーシック経由）",
+   "url": "https://www.pref.aichi.jp/press-release/unauthorized-access.html",
+   "checked_on": "2026-12-27",
+   "reason": "HTTP 307の自己リダイレクトが続き本文を取得できず"
   }
  ]
 }
