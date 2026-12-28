@@ -1036,12 +1036,6 @@
    "reason": "HTTP 406で取得できず"
   },
   {
-   "name": "愛知県（ferret One／ベーシック経由）",
-   "url": "https://www.pref.aichi.jp/press-release/unauthorized-access.html",
-   "checked_on": "2026-12-28",
-   "reason": "HTTP 307の自己リダイレクトが続き本文を取得できず"
-  },
-  {
    "name": "全日本空輸（旅客サービスシステム／Amadeus）の続報候補",
    "url": "https://www.ana.co.jp/ja/jp/special-notice/001612.html",
    "checked_on": "2026-12-28",
