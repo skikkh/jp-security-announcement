@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-28",
+ "checked_on": "2026-12-29",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -1040,6 +1040,24 @@
    "url": "https://www.ana.co.jp/ja/jp/special-notice/001612.html",
    "checked_on": "2026-12-28",
    "reason": "混雑・メンテナンス表示で本文を取得できず"
+  },
+  {
+   "name": "タワーレコード（タワーレコード オンライン）",
+   "url": "https://tower.jp/",
+   "checked_on": "2026-12-29",
+   "reason": "HTTP 503で取得できず"
+  },
+  {
+   "name": "しまむら（公式アプリ・オンラインストア／KARTE）第二報",
+   "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf",
+   "checked_on": "2026-12-29",
+   "reason": "HTTP 403で取得できず"
+  },
+  {
+   "name": "生活協同組合コープさっぽろ（組合員・スクールランチ利用者）",
+   "url": "https://www.sapporo.coop/information/press/6298.html",
+   "checked_on": "2026-12-29",
+   "reason": "HTTP 403ページのみで本文を取得できず"
   }
  ]
 }
