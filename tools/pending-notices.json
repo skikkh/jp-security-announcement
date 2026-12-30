@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-29",
+ "checked_on": "2026-12-31",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -1058,6 +1058,12 @@
    "url": "https://www.sapporo.coop/information/press/6298.html",
    "checked_on": "2026-12-29",
    "reason": "HTTP 403ページのみで本文を取得できず"
+  },
+  {
+   "name": "ソフマップ（PKSHA FAQ）",
+   "url": "https://www.sofmap.com/contents/?id=info&sid=261229",
+   "checked_on": "2026-12-31",
+   "reason": "接続エラーで取得できず"
   }
  ]
 }
