@@ -1060,12 +1060,6 @@
    "reason": "HTTP 403ページのみで本文を取得できず"
   },
   {
-   "name": "ソフマップ（PKSHA FAQ）",
-   "url": "https://www.sofmap.com/contents/?id=info&sid=261229",
-   "checked_on": "2026-12-31",
-   "reason": "接続エラーで取得できず"
-  },
-  {
    "name": "八十二長野銀行（OLTAクラウドファクタリング）",
    "url": "https://bank.82group.jp/hojin/oshirase/2026/20261229.html",
    "checked_on": "2026-12-31",
