@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-31",
+ "checked_on": "2027-01-01",
  "candidates": [
   {
    "name": "京都サンガF.C. ファンクラブ会員情報の誤送信",
@@ -1070,6 +1070,12 @@
    "url": "https://www.valuebooks.jp/notice/20261230",
    "checked_on": "2026-12-31",
    "reason": "HTTP 403で取得できず"
+  },
+  {
+   "name": "ソフマップ（ソフマップ メルカリ店・WASABI SWITCH経由）",
+   "url": "https://www.sofmap.com/contents/?id=info&sid=261029",
+   "checked_on": "2027-01-01",
+   "reason": "接続エラーで取得できず"
   }
  ]
 }
